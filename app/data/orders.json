@@ -1,0 +1,54 @@
+{
+  "order_1001": {
+    "order_id": "order_1001",
+    "customer_id": "cust_501",
+    "item": "Wireless Mouse",
+    "amount": 899,
+    "currency": "INR",
+    "purchase_date": "2026-08-10",
+    "delivery_date": "2026-08-14",
+    "return_window_days": 14,
+    "razorpay_payment_id": "pay_test_TQ1001",
+    "refund_status": "none",
+    "refunded_amount": 0
+  },
+  "order_1002": {
+    "order_id": "order_1002",
+    "customer_id": "cust_502",
+    "item": "Bluetooth Headphones",
+    "amount": 2499,
+    "currency": "INR",
+    "purchase_date": "2026-08-19",
+    "delivery_date": "2026-08-22",
+    "return_window_days": 14,
+    "razorpay_payment_id": "pay_test_TQ1002",
+    "refund_status": "none",
+    "refunded_amount": 0
+  },
+  "order_1003": {
+    "order_id": "order_1003",
+    "customer_id": "cust_503",
+    "item": "Mechanical Keyboard",
+    "amount": 5999,
+    "currency": "INR",
+    "purchase_date": "2026-08-20",
+    "delivery_date": "2026-08-23",
+    "return_window_days": 14,
+    "razorpay_payment_id": "pay_test_TQ1003",
+    "refund_status": "none",
+    "refunded_amount": 0
+  },
+  "order_1004": {
+    "order_id": "order_1004",
+    "customer_id": "cust_504",
+    "item": "USB-C Hub",
+    "amount": 1299,
+    "currency": "INR",
+    "purchase_date": "2026-05-01",
+    "delivery_date": "2026-05-04",
+    "return_window_days": 14,
+    "razorpay_payment_id": "pay_test_TQ1004",
+    "refund_status": "none",
+    "refunded_amount": 0
+  }
+}
